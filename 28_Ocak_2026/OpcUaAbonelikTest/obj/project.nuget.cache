@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "dgSpecHash": "NoNXbGJeaqs=",
+  "success": true,
+  "projectFilePath": "/Users/iremyasar/Desktop/28_Ocak_2026/28_Ocak_2026/OpcUaAbonelikTest/OpcUaAbonelikTest.csproj",
+  "expectedPackageFiles": [
+    "/Users/iremyasar/.nuget/packages/bcrypt.net-next/4.0.3/bcrypt.net-next.4.0.3.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/bitfaster.caching/2.5.4/bitfaster.caching.2.5.4.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/microsoft.aspnetcore.authentication.jwtbearer/10.0.2/microsoft.aspnetcore.authentication.jwtbearer.10.0.2.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/microsoft.aspnetcore.openapi/10.0.2/microsoft.aspnetcore.openapi.10.0.2.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/microsoft.aspnetcore.signalr/1.2.9/microsoft.aspnetcore.signalr.1.2.9.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/microsoft.entityframeworkcore/10.0.2/microsoft.entityframeworkcore.10.0.2.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/microsoft.entityframeworkcore.abstractions/10.0.2/microsoft.entityframeworkcore.abstractions.10.0.2.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/microsoft.entityframeworkcore.analyzers/10.0.2/microsoft.entityframeworkcore.analyzers.10.0.2.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/microsoft.entityframeworkcore.inmemory/10.0.2/microsoft.entityframeworkcore.inmemory.10.0.2.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/microsoft.identitymodel.abstractions/8.0.1/microsoft.identitymodel.abstractions.8.0.1.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/microsoft.identitymodel.jsonwebtokens/8.0.1/microsoft.identitymodel.jsonwebtokens.8.0.1.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/microsoft.identitymodel.logging/8.0.1/microsoft.identitymodel.logging.8.0.1.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/microsoft.identitymodel.protocols/8.0.1/microsoft.identitymodel.protocols.8.0.1.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/microsoft.identitymodel.protocols.openidconnect/8.0.1/microsoft.identitymodel.protocols.openidconnect.8.0.1.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/microsoft.identitymodel.tokens/8.0.1/microsoft.identitymodel.tokens.8.0.1.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/newtonsoft.json/13.0.4/newtonsoft.json.13.0.4.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/npgsql/10.0.1/npgsql.10.0.1.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/opcfoundation.netstandard.opc.ua/1.5.378.65/opcfoundation.netstandard.opc.ua.1.5.378.65.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/opcfoundation.netstandard.opc.ua.client/1.5.378.65/opcfoundation.netstandard.opc.ua.client.1.5.378.65.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/opcfoundation.netstandard.opc.ua.configuration/1.5.378.65/opcfoundation.netstandard.opc.ua.configuration.1.5.378.65.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/opcfoundation.netstandard.opc.ua.core/1.5.378.65/opcfoundation.netstandard.opc.ua.core.1.5.378.65.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/opcfoundation.netstandard.opc.ua.gds.client.common/1.5.378.65/opcfoundation.netstandard.opc.ua.gds.client.common.1.5.378.65.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/opcfoundation.netstandard.opc.ua.gds.server.common/1.5.378.65/opcfoundation.netstandard.opc.ua.gds.server.common.1.5.378.65.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/opcfoundation.netstandard.opc.ua.security.certificates/1.5.378.65/opcfoundation.netstandard.opc.ua.security.certificates.1.5.378.65.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/opcfoundation.netstandard.opc.ua.server/1.5.378.65/opcfoundation.netstandard.opc.ua.server.1.5.378.65.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/opcfoundation.netstandard.opc.ua.types/1.5.378.65/opcfoundation.netstandard.opc.ua.types.1.5.378.65.nupkg.sha512",
+    "/Users/iremyasar/.nuget/packages/system.identitymodel.tokens.jwt/8.0.1/system.identitymodel.tokens.jwt.8.0.1.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.AspNetCore.SignalR ayıklanmayacak. Bu paketi bağımlılıklarınızdan kaldırmayı düşünün, çünkü muhtemelen gereksizdir.",
+      "projectPath": "/Users/iremyasar/Desktop/28_Ocak_2026/28_Ocak_2026/OpcUaAbonelikTest/OpcUaAbonelikTest.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/iremyasar/Desktop/28_Ocak_2026/28_Ocak_2026/OpcUaAbonelikTest/OpcUaAbonelikTest.csproj",
+      "libraryId": "Microsoft.AspNetCore.SignalR",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

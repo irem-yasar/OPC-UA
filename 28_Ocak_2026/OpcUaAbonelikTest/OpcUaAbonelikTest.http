@@ -1,0 +1,6 @@
+@OpcUaAbonelikTest_HostAddress = http://localhost:5262
+
+GET {{OpcUaAbonelikTest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
